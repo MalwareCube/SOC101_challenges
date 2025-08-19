@@ -91,7 +91,7 @@
             "question": "Submit the hash value to VirusTotal. What is the <b>Popular threat label</b> returned for this sample?",
             "type": "text_input",
             "placeholder": "Enter your answer here",
-            "correct_answers": ["downloader.autdwnlrner/w97m"]  
+            "correct_answers": ["downloader.autdwnlrner/w97m", "trojan.autdwnlrner/w97m"]  
         },
 
         {
