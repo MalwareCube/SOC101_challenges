@@ -46,7 +46,7 @@
             "type": "text_input",
             "hint": "The keyword for this technique is <b>Token Impersonation</b>.",
             "placeholder": "Enter your answer here",
-            "correct_answers": ["DuplicateToken", "DuplicateToken(Ex)", "ImpersonateLoggedOnUser", "SetThreadToken"]
+            "correct_answers": ["DuplicateToken", "DuplicateToken(Ex)", "DuplicateTokenEx", "ImpersonateLoggedOnUser", "SetThreadToken"]
         },
         {
             "quid": "ce6bdcd4",
@@ -57,10 +57,10 @@
         },
         {
             "quid": "bdab56ec",
-            "question": "Around the same timeframe, endpoint logs in the SIEM reported that the system's <b>Endpoint Detection and Response (EDR)</b> tool was turned off and <b>disabled</b>. What <b>sub-technique</b> ID is this event likely referring to?",
+            "question": "Around the same timeframe, endpoint logs in the SIEM reported that the system's <b>Endpoint Detection and Response (EDR)</b> tool was turned off and <b>disabled</b>. What <b>technique</b> ID is this event likely referring to?",
             "type": "text_input",
             "placeholder": "Enter your answer here",
-            "correct_answers": ["T1562.001"]
+            "correct_answers": ["T1685.001", "T1562.001", "T1685", "T1562", "T1562.006", "T1685.003"]
         },
         {
             "quid": "7fd3577f",
